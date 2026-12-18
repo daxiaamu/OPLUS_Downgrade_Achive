@@ -6,7 +6,7 @@
 
 | 降级方向 | 版本目录数 | Markdown |
 |---|---:|---|
-| OS 17 → OS 16 | 142 | [查看汇总](docs/OS17-to-OS16.md) |
+| OS 17 → OS 16 | 155 | [查看汇总](docs/OS17-to-OS16.md) |
 | OS 16 → OS 15 | 138 | [查看汇总](docs/OS16-to-OS15.md) |
 | OS 15 → OS 14 | 103 | [查看汇总](docs/OS15-to-OS14.md) |
 | OS 14 → OS 13 | 92 | [查看汇总](docs/OS14-to-OS13.md) |

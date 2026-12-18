@@ -22,6 +22,7 @@
 | OPPO A7i（PLT150） | 降级包ColorOS PLT150_16.0.5.1000(CN01) C.54 | 7.80 GB | [夸克](https://pan.quark.cn/s/184b7f88a958) · [百度](https://pan.baidu.com/s/1YD3KPGeco0thokgGxz09Ww?pwd=dxam) |
 | OPPO Find N2（PGU110） | 降级包ColorOS PGU110_16.0.5.1300(CN01) H.21 | 10.47 GB | [夸克](https://pan.quark.cn/s/4759e711fdce) · [百度](https://pan.baidu.com/s/1kVKv1PtOJqrRElsUWK8kMA?pwd=dxam) |
 | OPPO Find N2 Flip（PGT110） | 降级包ColorOS PGT110_16.0.5.1301(CN01) H.32 | 10.15 GB | [夸克](https://pan.quark.cn/s/5383094b5e8a) · [百度](https://pan.baidu.com/s/1Dzh3cn61gXJqN8HibUsTOQ?pwd=dxam) |
+| OPPO Find N2 Flip（PGT110） | 降级包ColorOS PGT110_16.0.5.1601(CN01) H.33 | 待补充（目录仅有说明） | 即将更新网盘链接，请访问[oplusrom.com](https://oplusrom.com)查看 |
 | OPPO Find N3（PHN110） | 降级包ColorOS PHN110_16.0.5.1201(CN01) H.22 | 9.97 GB | [夸克](https://pan.quark.cn/s/aaee07ef0e92) · [百度](https://pan.baidu.com/s/1wQDKLeJeK8vm8K9Fmka9kg?pwd=dxam) |
 | OPPO Find N3 Flip（PHT110） | 降级包ColorOS PHT110_16.0.3.510(CN01) H.27 | 10.56 GB | [夸克](https://pan.quark.cn/s/a8f1c5376704) |
 | OPPO Find N5（PKH110） | 降级包ColorOS PKH110_16.0.9.400(CN01) C.95 | 11.13 GB | [夸克](https://pan.quark.cn/s/f0c047fd2f21) · [百度](https://pan.baidu.com/s/1cvAGs8oxhX5uiC0zy2rlSQ?pwd=dxam) |
@@ -161,6 +162,18 @@
 | 一加平板 4（OPD2514，欧洲 EEA） | 降级包OxygenOS OPD2514_16.0.9.401(EX01) A.32_EEA | 7.41 GB | [夸克](https://pan.quark.cn/s/824fed8eed7c) · [百度](https://pan.baidu.com/s/1Sf64Aj-TmGKAgySqcC2KYg?pwd=dxam) |
 | 一加平板 4（OPD2514，全球 GLO） | 降级包OxygenOS OPD2514_16.0.9.401(EX01) A.32_GLO | 7.42 GB | [夸克](https://pan.quark.cn/s/ebc709a02a04) · [百度](https://pan.baidu.com/s/1FDsz7N1VE2rvZktS2tTZHQ?pwd=dxam) |
 | 一加平板 4（OPD2514，印度 IN） | 降级包OxygenOS OPD2514_16.0.9.401(EX01) A.32_IN | 7.37 GB | [夸克](https://pan.quark.cn/s/8c8762b31ad3) · [百度](https://pan.baidu.com/s/1QoVCKSNElKy8D0CY13ti7Q?pwd=dxam) |
+| 一加 11（CPH2451，北美 NA） | 降级包OxygenOS CPH2451_16.0.5.1301(EX01) H.16 | 8.22 GB | 即将更新网盘链接，请访问[oplusrom.com](https://oplusrom.com)查看 |
+| 一加 12R（CPH2585，印度 IN） | 降级包OxygenOS CPH2585_16.0.5.1301(EX01) F.88 | 8.21 GB | 即将更新网盘链接，请访问[oplusrom.com](https://oplusrom.com)查看 |
+| 一加 13R（CPH2645，欧洲 EEA） | 降级包OxygenOS CPH2645_16.0.9.402(EX01) F.88_EEA | 8.59 GB | 即将更新网盘链接，请访问[oplusrom.com](https://oplusrom.com)查看 |
+| 一加 13R（CPH2645，全球 GLO） | 降级包OxygenOS CPH2645_16.0.9.402(EX01) F.88_GLO | 8.28 GB | 即将更新网盘链接，请访问[oplusrom.com](https://oplusrom.com)查看 |
+| 一加 13R（CPH2647，北美 NA） | 降级包OxygenOS CPH2647_16.0.9.402(EX01) F.88 | 8.35 GB | 即将更新网盘链接，请访问[oplusrom.com](https://oplusrom.com)查看 |
+| 一加 Nord 5（CPH2707，印度 IN） | 降级包OxygenOS CPH2707_16.0.5.1301(EX01) C.88 | 8.61 GB | 即将更新网盘链接，请访问[oplusrom.com](https://oplusrom.com)查看 |
+| 一加 Nord 5（CPH2709，全球 GLO） | 降级包OxygenOS CPH2709_16.0.5.1301(EX01) C.88_GLO | 8.55 GB | 即将更新网盘链接，请访问[oplusrom.com](https://oplusrom.com)查看 |
+| 一加 Nord CE5（CPH2717，印度 IN） | 降级包OxygenOS CPH2717_16.0.5.1300(EX01) C.88 | 8.56 GB | 即将更新网盘链接，请访问[oplusrom.com](https://oplusrom.com)查看 |
+| 一加 Nord CE6（CPH2807，全球 GLO） | 降级包OxygenOS CPH2807_16.0.5.1101(EX01) A.88_GLO | 7.42 GB | 即将更新网盘链接，请访问[oplusrom.com](https://oplusrom.com)查看 |
+| 一加平板 2（OPD2403，印度 IN） | 降级包OxygenOS OPD2403_16.0.5.1002(EX01) F.31 | 7.25 GB | 即将更新网盘链接，请访问[oplusrom.com](https://oplusrom.com)查看 |
+| 一加平板 2（OPD2403，欧洲 EEA） | 降级包OxygenOS OPD2403_16.0.5.1002(EX01) F.88_EEA | 7.15 GB | 即将更新网盘链接，请访问[oplusrom.com](https://oplusrom.com)查看 |
+| 一加平板 2（OPD2403，全球 GLO） | 降级包OxygenOS OPD2403_16.0.5.1002(EX01) F.88_GLO | 7.18 GB | 即将更新网盘链接，请访问[oplusrom.com](https://oplusrom.com)查看 |
 | 一加 15（CPH2745，印度 IN） | 降级包OxygenOS CPH2745_16.0.3.503(EX01) A.27 | 包1 9.42 GB；包2 9.42 GB | [夸克](https://pan.quark.cn/s/cc092858ac1c) · [百度](https://pan.baidu.com/s/1CsTdL14-dEWm4iTR6ofaBg?pwd=dxam) |
 | 一加 15（CPH2747，欧洲 EU） | 降级包OxygenOS CPH2747_16.0.3.503(EX01) A.27_EU | 包1 9.47 GB；包2 9.47 GB | [夸克](https://pan.quark.cn/s/02f11dbfa62a) · [百度](https://pan.baidu.com/s/1e1uCgj8lJpL4LFqHlB8E3w?pwd=dxam) |
 | 一加 15（CPH2747，全球 GLO） | 降级包OxygenOS CPH2747_16.0.3.503(EX01) A.27_GLO | 包1 9.15 GB；包2 9.15 GB | [夸克](https://pan.quark.cn/s/65beb0fd7706) · [百度](https://pan.baidu.com/s/1IBkJkn0X4VEeG9qHrwkWIg?pwd=dxam) |
