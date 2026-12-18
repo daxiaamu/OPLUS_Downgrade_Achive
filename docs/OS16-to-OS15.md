@@ -2,7 +2,7 @@
 
 链接失效请反馈酷安@大侠阿木
 
-整理自 [oplusrom.com](https://oplusrom.com)，更新至 **2026.11.27**。
+整理自 [oplusrom.com](https://oplusrom.com)，更新至 **2026.12.19**。
 
 按降级目录的目标版本归档，包含国行及海外版；具体适用源版本、地区及刷入要求请以对应机型说明为准。大小按十进制 GB 统计，仅提供网盘分享链接。
 
@@ -40,7 +40,7 @@
 | OPPO Find X8 Pro（PKC110） | 降级包ColorOS PKC110_15.0.0.841(CN01) A.88 | 9.82 GB | [夸克](https://pan.quark.cn/s/0ed51ea886b1) · [百度](https://pan.baidu.com/s/19tpaft155EBidFVveZgQUw?pwd=dxam) |
 | OPPO Find X8 Pro（PKC110） | 降级包ColorOS PKC110_15.0.0.850(CN01) A.90 | 9.87 GB | [夸克](https://pan.quark.cn/s/1658de8ba80b) · [百度](https://pan.baidu.com/s/14CxF8I0Gh8irND80EwPLYQ?pwd=dxam) |
 | OPPO Find X8 Pro 卫星通信版（PKC130） | 降级包ColorOS PKC130_15.0.0.850(CN01) A.90 | 9.87 GB | [夸克](https://pan.quark.cn/s/7da3a4711ee3) · [百度](https://pan.baidu.com/s/1BJ9DN_GpB3-5PY8akepTiw?pwd=dxam) |
-| OPPO Find X8 Ultra（PKJ110） | 降级包ColorOS PKJ110_15.0.1.502(CN01) A.55 | 10.52 GB | [夸克](https://pan.quark.cn/s/dc808a4f8bfe) · [百度](https://pan.baidu.com/s/1s9E2Gv88PBS2vMAFEkX5Kg?pwd=dxam) |
+| OPPO Find X8 Ultra（PKJ110） | 降级包ColorOS PKJ110_15.0.1.502(CN01) A.55 | 10.52 GB | [夸克](https://pan.quark.cn/s/4063458342a0) · [百度](https://pan.baidu.com/s/1s9E2Gv88PBS2vMAFEkX5Kg?pwd=dxam) |
 | OPPO Find X8 Ultra 卫星通信版（PKU110） | 降级包ColorOS PKU110_15.0.1.502(CN01) A.55 | 10.48 GB | [夸克](https://pan.quark.cn/s/f8a76b3e4056) · [百度](https://pan.baidu.com/s/1I9OVgNMTOqZ_2QoVx14dPQ?pwd=dxam) |
 | OPPO Find X8s（PKT110） | 降级包ColorOS PKT110_15.0.1.610(CN01) A.60 | 10.03 GB | [夸克](https://pan.quark.cn/s/abd0086e8ff8) · [百度](https://pan.baidu.com/s/1pwUnQ2sKtrUJVi-v-WXeLA?pwd=dxam) |
 | OPPO Find X8s+（PLB110） | 降级包ColorOS PLB110_15.0.1.700(CN01) A.62 | 10.33 GB | [夸克](https://pan.quark.cn/s/1ad6cd8616e9) |
@@ -50,7 +50,7 @@
 | OPPO K12x（PJT110） | 降级包ColorOS PJT110_15.0.0.1362(CN01) C.70 | 7.97 GB | [夸克](https://pan.quark.cn/s/b3bd0c01236e) |
 | OPPO K13 Turbo（PLM110） | 降级包ColorOS PLM110_15.0.2.701(CN01) A.25 | 9.39 GB | [夸克](https://pan.quark.cn/s/576927c391d8) · [百度](https://pan.baidu.com/s/1C3xy32Q3xFDZgfjXOWzjyw?pwd=dxam) |
 | OPPO K13 Turbo Pro（PLE110） | 降级包ColorOS PLE110_15.0.2.601(CN01) A.26 | 9.14 GB | [夸克](https://pan.quark.cn/s/387aa227ccb2) |
-| OPPO Pad 2（OPD2201） | 降级包ColorOS OPD2201_15.0.0.1351(CN01) F.15 | 6.86 GB | [夸克](https://pan.quark.cn/s/b381c5d72b45) |
+| OPPO Pad 2（OPD2201） | 降级包ColorOS OPD2201_15.0.0.1351(CN01) F.15 | 6.86 GB | [夸克](https://pan.quark.cn/s/b381c5d72b45) · [百度](https://pan.baidu.com/s/11MF6POxNBQ50nENjk4VmWA?pwd=dxam) |
 | OPPO Pad 3（OPD2405） | 降级包ColorOS OPD2405_15.0.0.1351(CN01) A.40 | 8.12 GB | [夸克](https://pan.quark.cn/s/8bffb591e750) |
 | OPPO Pad 3 Pro（OPD2401） | 降级包ColorOS OPD2401_15.0.0.1303(CN01) C.23 | 7.96 GB | [夸克](https://pan.quark.cn/s/da0f338fa9b6) |
 | OPPO Pad 4 Pro（OPD2409） | 降级包ColorOS OPD2409_15.0.1.810(CN01) A.47 | 7.35 GB | [夸克](https://pan.quark.cn/s/a755a87ed75b) · [百度](https://pan.baidu.com/s/1sYau33v37tPGyFH0DFtWAA?pwd=dxam) |

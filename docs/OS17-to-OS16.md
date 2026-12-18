@@ -4,7 +4,7 @@
 
 说明
 
-1. 以下降级包整理自 [oplusrom.com](https://oplusrom.com)，更新至 **2026.12.04**。持续收录中
+1. 以下降级包整理自 [oplusrom.com](https://oplusrom.com)，更新至 **2026.12.19**。持续收录中
 2. 刷入降级包可以在 ROOT 后使用 [oplus盒子](https://optool.daxiaamu.com/oplusbox)的【增强型本地安装】功能，或[联系大侠阿木降级](https://120.oplus.icu)。
 
 按海外机型名称、型号代码和地区选择，不能仅凭对应国行机型名称混用。
@@ -17,6 +17,8 @@
 | OPPO A6s（PLT120） | 降级包ColorOS PLT120_16.0.5.702(CN01) C.53 | 7.78 GB | [夸克](https://pan.quark.cn/s/c93854dd58e6) · [百度](https://pan.baidu.com/s/1MMOi_UKoP1ThqMJ-MtVHuA?pwd=dxam) |
 | OPPO A6v（PLT130） | 降级包ColorOS PLT130_16.0.5.1000(CN01) C.54 | 7.84 GB | [夸克](https://pan.quark.cn/s/1e67d6be4646) |
 | OPPO A6x（PLT140） | 降级包ColorOS PLT140_16.0.5.1000(CN01) C.54 | 7.80 GB | [夸克](https://pan.quark.cn/s/f5f132d93488) · [百度](https://pan.baidu.com/s/1m0wXxiH67Y9bIWX9gTarBw?pwd=dxam) |
+| OPPO A7 Pro（PYE110） | 降级包ColorOS PYE110_16.0.10.901(CN01) A.41 | 8.16 GB | [夸克](https://pan.quark.cn/s/5da4d9a6b681) · [百度](https://pan.baidu.com/s/1EgibQarA20MVepO8ZRcV6w?pwd=dxam) |
+| OPPO A7 Pro（PYE110） | 降级包ColorOS PYE110_16.0.10.901(CN01) A.41_CN_CMCC | 9.26 GB | [夸克](https://pan.quark.cn/s/8fd0f6a41120) · [百度](https://pan.baidu.com/s/1sL3WyMpQFJpZS0whb8_vFA?pwd=dxam) |
 | OPPO A7i（PLT150） | 降级包ColorOS PLT150_16.0.5.1000(CN01) C.54 | 7.80 GB | [夸克](https://pan.quark.cn/s/184b7f88a958) · [百度](https://pan.baidu.com/s/1YD3KPGeco0thokgGxz09Ww?pwd=dxam) |
 | OPPO Find N2（PGU110） | 降级包ColorOS PGU110_16.0.5.1300(CN01) H.21 | 10.47 GB | [夸克](https://pan.quark.cn/s/4759e711fdce) · [百度](https://pan.baidu.com/s/1kVKv1PtOJqrRElsUWK8kMA?pwd=dxam) |
 | OPPO Find N2 Flip（PGT110） | 降级包ColorOS PGT110_16.0.5.1301(CN01) H.32 | 10.15 GB | [夸克](https://pan.quark.cn/s/5383094b5e8a) · [百度](https://pan.baidu.com/s/1Dzh3cn61gXJqN8HibUsTOQ?pwd=dxam) |
@@ -39,9 +41,8 @@
 | OPPO Find X8s（PKT110） | 降级包ColorOS PKT110_16.0.9.400(CN01) C.60 | 10.54 GB | [夸克](https://pan.quark.cn/s/f9c59e0f07a1) · [百度](https://pan.baidu.com/s/1h5ZDWENC94X3MxE5YJ6MzQ?pwd=dxam) |
 | OPPO Find X8s+（PLB110） | 降级包ColorOS PLB110_16.0.9.400(CN01) C.60 | 10.83 GB | [夸克](https://pan.quark.cn/s/ed626c53d708) · [百度](https://pan.baidu.com/s/1j4WpDnfWykI2kGdhUgX7BA?pwd=dxam) |
 | OPPO Find X9（PLJ110） | 降级包ColorOS PLJ110_16.0.9.401(CN01) A.14 | 11.53 GB | [夸克](https://pan.quark.cn/s/1ee0f3204ce3) · [百度](https://pan.baidu.com/s/1_IdfZaARjowtCfHt6vM5AQ?pwd=dxam) |
-| OPPO Find X9 Pro（PLG110） | 降级包 PLG110_16.0.8.301(CN01) A.13 | 11.55 GB | [夸克](https://pan.quark.cn/s/b8cbb2c56b0c) · [百度](https://pan.baidu.com/s/1YOfhRK_syY28ahy72Xy4gg?pwd=dxam) |
-| OPPO Find X9 Pro（PLG110） | 降级包ColorOS PLG110_16.0.8.301(CN01) A.13 | 11.55 GB | [夸克](https://pan.quark.cn/s/0ee7a2a4d5c0) |
-| OPPO Find X9 Pro 卫星通信版（PLG120） | 降级包ColorOS PLG120_16.0.8.301(CN01) A.13 | 11.46 GB | [夸克](https://pan.quark.cn/s/13b1e42b6790) · [百度](https://pan.baidu.com/s/1tHhRudvZL7zax4lOu-N3eA?pwd=dxam) |
+| OPPO Find X9 Pro（PLG110） | 降级包ColorOS PLG110_16.0.8.301(CN01) A.13 | 11.55 GB | [夸克](https://pan.quark.cn/s/0ee7a2a4d5c0) · [百度](https://pan.baidu.com/s/1hXypLZz6vFRXEptRi0taxw?pwd=dxam) |
+| OPPO Find X9 Pro 卫星通信版（PLG120） | 降级包ColorOS PLG120_16.0.8.301(CN01) A.13 | 11.46 GB | [夸克](https://pan.quark.cn/s/13b1e42b6790) · [夸克](https://pan.quark.cn/s/6990f1941898) · [百度](https://pan.baidu.com/s/1tHhRudvZL7zax4lOu-N3eA?pwd=dxam) · [百度](https://pan.baidu.com/s/17jYMyceByiYQiQwnmfGFew?pwd=dxam) |
 | OPPO Find X9 Ultra（PMA110） | 降级包ColorOS PMA110_16.0.8.306(CN01) A.55 | 12.32 GB | [夸克](https://pan.quark.cn/s/73301ee168db) · [百度](https://pan.baidu.com/s/133BDZf7Z5XJscERpx5QVxQ?pwd=dxam) |
 | OPPO Find X9 Ultra 卫星通信版（PMA120） | 降级包ColorOS PMA120_16.0.8.306(CN01) A.55 | 12.34 GB | [夸克](https://pan.quark.cn/s/b04976427a71) · [百度](https://pan.baidu.com/s/1wiV3hSeWnjCV0MzeRteWIw?pwd=dxam) |
 | OPPO Find X9s Pro（PME110） | 降级包ColorOS PME110_16.0.9.402(CN01) A.59 | 11.68 GB | [夸克](https://pan.quark.cn/s/38f6465952d9) · [百度](https://pan.baidu.com/s/1KIiV82IZnvRfv3MWzqQsqg?pwd=dxam) |
@@ -51,6 +52,7 @@
 | OPPO K15（PYD110） | 降级包ColorOS PYD110_16.0.9.404(CN01) A.14 | 9.60 GB | [夸克](https://pan.quark.cn/s/7a818f0b2b10) · [百度](https://pan.baidu.com/s/1l4ktapgkmtFvp0oTJVxy0w?pwd=dxam) |
 | OPPO K15 Pro（PMH110） | 降级包ColorOS PMH110_16.0.10.600(CN01) A.27 | 10.62 GB | [夸克](https://pan.quark.cn/s/7b25c0d753f1) · [百度](https://pan.baidu.com/s/1GGy6LJrj5EX3nzCsp9TSGQ?pwd=dxam) |
 | OPPO K15 Pro+（PMG110） | 降级包ColorOS PMG110_16.0.10.500(CN01) A.21 | 10.11 GB | [夸克](https://pan.quark.cn/s/40df55e34ee1) · [百度](https://pan.baidu.com/s/1vo0-ch7wSJR5PK2m5h__Zw?pwd=dxam) |
+| OPPO K15s（PYE130） | 降级包ColorOS PYE130_16.0.10.901(CN01) A.41 | 8.16 GB | [夸克](https://pan.quark.cn/s/a09114df8e5a) · [百度](https://pan.baidu.com/s/1E19Q1zgxSBnQQrz6uBYw8w?pwd=dxam) |
 | OPPO Pad 3（OPD2405） | 降级包ColorOS OPD2405_16.0.5.1301(CN01) C.22 | 9.24 GB | [夸克](https://pan.quark.cn/s/b6c654c7cdab) · [百度](https://pan.baidu.com/s/1MlWj0rwQwXbxBtQ0EMpZDw?pwd=dxam) |
 | OPPO Pad 3 Pro（OPD2401） ※ | 降级包ColorOS OPD2401_16.0.5.1201(CN01) F.88 | 9.05 GB | [夸克](https://pan.quark.cn/s/dff55ba08ed8) · [百度](https://pan.baidu.com/s/15qjGgZcxv2SQWHee8CoiBQ?pwd=dxam) |
 | OPPO Pad 4 Pro（OPD2409） ※ | 降级包ColorOS OPD2409_16.0.8.300(CN01) C.33 | 9.31 GB | [夸克](https://pan.quark.cn/s/bb9fb0511046) · [百度](https://pan.baidu.com/s/1GDmL_39mA0FU3DfPI8Zo4g?pwd=dxam) |
@@ -132,8 +134,12 @@
 | 一加 Turbo 6X（PYS110） | 降级包ColorOS PYS110_16.0.5.1100(CN01) A.37 | 10.06 GB | [夸克](https://pan.quark.cn/s/8def9a635de4) · [百度](https://pan.baidu.com/s/1xHXbXYCa9YC0QcouFm-3NQ?pwd=dxam) |
 | 一加 Turbo 6X Pro（PYR110） | 降级包ColorOS PYR110_16.0.5.1301(CN01) A.22 | 10.49 GB | [夸克](https://pan.quark.cn/s/43c6ef79ad29) · [百度](https://pan.baidu.com/s/110uFy-ZRqixvETtjIK9j2Q?pwd=dxam) |
 | 一加 12（CPH2573，印度 IN） | 降级包OxygenOS CPH2573_16.0.10.501(EX01) F.57 | 8.41 GB | [夸克](https://pan.quark.cn/s/42c9a92bed83) · [百度](https://pan.baidu.com/s/1t3mtXAh02UtCl_K_FR5dxA?pwd=dxam) |
+| 一加 12（CPH2581，欧洲 EEA） | 降级包OxygenOS CPH2581_16.0.10.501(EX01) F.57_EEA | 8.06 GB | [夸克](https://pan.quark.cn/s/6af3c1c779aa) · [百度](https://pan.baidu.com/s/1tMNAol3IAcp81YABoLm3uw?pwd=dxam) |
+| 一加 12（CPH2583，北美 NA） | 降级包OxygenOS CPH2583_16.0.10.501(EX01) F.57 | 8.46 GB | [夸克](https://pan.quark.cn/s/f8bd395a2d65) · [百度](https://pan.baidu.com/s/1-Pu-GscbXvdllkwooYy-sQ?pwd=dxam) |
 | 一加 13（CPH2649，印度 IN） | 降级包OxygenOS CPH2649_16.0.10.501(EX01) F.93 | 8.68 GB | [夸克](https://pan.quark.cn/s/cbb88524e498) · [百度](https://pan.baidu.com/s/1Frac_Q0Q-jizBDR8Rn0LFw?pwd=dxam) |
+| 一加 13（CPH2653，欧洲 EEA） | 降级包OxygenOS CPH2653_16.0.10.600(EX01) F.88_EEA | 8.33 GB | [夸克](https://pan.quark.cn/s/8d971d50c627) |
 | 一加 13（CPH2653，全球 GLO） | 降级包OxygenOS CPH2653_16.0.10.600(EX01) F.94_GLO | 8.33 GB | [夸克](https://pan.quark.cn/s/45d9f5624f4a) · [百度](https://pan.baidu.com/s/1OAq9y9uvnFDatSOPUZNu_Q?pwd=dxam) |
+| 一加 13（CPH2655，北美 NA） | 降级包OxygenOS CPH2655_16.0.10.501(EX01) F.88 | 8.73 GB | [夸克](https://pan.quark.cn/s/e224ef611ac1) |
 | 一加 13s（CPH2723，地区未注明） | 降级包OxygenOS CPH2723_16.0.10.500(EX01) C.58 | 8.28 GB | [夸克](https://pan.quark.cn/s/ffabcec19788) · [百度](https://pan.baidu.com/s/1Xp_kVBeXKsYSP1h6L3eTWQ?pwd=dxam) |
 | 一加 15（CPH2745，印度 IN） | 降级包OxygenOS CPH2745_16.0.8.300(EX01) A.42 | 9.63 GB | [夸克](https://pan.quark.cn/s/c7c6e4822b79) · [百度](https://pan.baidu.com/s/1NreHzzNIV5e5Uz0IjlwkXg?pwd=dxam) |
 | 一加 15（CPH2747，欧洲 EU） | 降级包OxygenOS CPH2747_16.0.8.300(EX01) A.42_EU | 9.67 GB | [夸克](https://pan.quark.cn/s/10876fc420e9) · [百度](https://pan.baidu.com/s/1MLYFb_MrGzxcjhQ0ucMa9g?pwd=dxam) |
@@ -143,6 +149,15 @@
 | 一加 15R（CPH2767，印度 IN） | 降级包OxygenOS CPH2767_16.0.10.600(EX01) A.52 | 8.12 GB | [夸克](https://pan.quark.cn/s/85fa9d806fcf) · [百度](https://pan.baidu.com/s/11KdJElHZaPlQnDehnEGP0w?pwd=dxam) |
 | 一加 15R（CPH2769，欧洲 EEA） | 降级包OxygenOS CPH2769_16.0.10.600(EX01) A.52_EEA | 8.22 GB | [夸克](https://pan.quark.cn/s/a4a13b661a30) · [百度](https://pan.baidu.com/s/1QB2puvfFT9EDoQzDPxZ9VQ?pwd=dxam) |
 | 一加 15R（CPH2769，全球 GLO） | 降级包OxygenOS CPH2769_16.0.10.600(EX01) A.52_GLO | 7.91 GB | [夸克](https://pan.quark.cn/s/e65b7fdddafc) · [百度](https://pan.baidu.com/s/17L8hvEghdTTVD2ecw38O6w?pwd=dxam) |
+| 一加 Nord 6（CPH2793，印度 IN） | 降级包OxygenOS CPH2793_16.0.5.1200(EX01) A.88 | 8.08 GB | [夸克](https://pan.quark.cn/s/a3d0805ff7a8) |
+| 一加 Nord 6（CPH2795，全球 GLO） | 降级包OxygenOS CPH2795_16.0.5.1200(EX01) A.88_GLO | 7.79 GB | [夸克](https://pan.quark.cn/s/0f6e40324213) |
+| 一加 Nord CE 6 Lite（CPH2943，印度 IN） | 降级包OxygenOS CPH2943_16.0.5.1203(EX01) A.88 | 8.01 GB | [夸克](https://pan.quark.cn/s/beb065cd67de) |
+| 一加 Nord CE6（CPH2805，印度 IN） | 降级包OxygenOS CPH2805_16.0.5.1101(EX01) A.88 | 7.69 GB | [夸克](https://pan.quark.cn/s/53d675d9fa80) |
+| 一加 Open（CPH2551，印度 IN） | 降级包OxygenOS CPH2551_16.0.5.1301(EX01) H.88 | 9.02 GB | [夸克](https://pan.quark.cn/s/17fd333be6e9) |
+| 一加 Open（CPH2551，欧洲 EEA） | 降级包OxygenOS CPH2551_16.0.5.1301(EX01) H.88_EEA | 8.67 GB | [夸克](https://pan.quark.cn/s/b2bbe792fad5) |
+| 一加平板 3（OPD2415，印度 IN） | 降级包OxygenOS OPD2415_16.0.10.600(EX01) C.88 | 6.48 GB | [夸克](https://pan.quark.cn/s/6f08fe60ac5a) |
+| 一加平板 3（OPD2415，欧洲 EEA） | 降级包OxygenOS OPD2415_16.0.10.600(EX01) C.88_EEA | 6.41 GB | [夸克](https://pan.quark.cn/s/1cceddbff24f) |
+| 一加平板 3（OPD2415，全球 GLO） | 降级包OxygenOS OPD2415_16.0.10.600(EX01) C.88_GLO | 6.41 GB | [夸克](https://pan.quark.cn/s/ac2704456181) |
 | 一加平板 4（OPD2514，欧洲 EEA） | 降级包OxygenOS OPD2514_16.0.9.401(EX01) A.32_EEA | 7.41 GB | [夸克](https://pan.quark.cn/s/824fed8eed7c) · [百度](https://pan.baidu.com/s/1Sf64Aj-TmGKAgySqcC2KYg?pwd=dxam) |
 | 一加平板 4（OPD2514，全球 GLO） | 降级包OxygenOS OPD2514_16.0.9.401(EX01) A.32_GLO | 7.42 GB | [夸克](https://pan.quark.cn/s/ebc709a02a04) · [百度](https://pan.baidu.com/s/1FDsz7N1VE2rvZktS2tTZHQ?pwd=dxam) |
 | 一加平板 4（OPD2514，印度 IN） | 降级包OxygenOS OPD2514_16.0.9.401(EX01) A.32_IN | 7.37 GB | [夸克](https://pan.quark.cn/s/8c8762b31ad3) · [百度](https://pan.baidu.com/s/1QoVCKSNElKy8D0CY13ti7Q?pwd=dxam) |

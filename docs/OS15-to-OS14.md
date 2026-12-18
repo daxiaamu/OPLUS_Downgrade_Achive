@@ -2,7 +2,7 @@
 
 链接失效请反馈酷安@大侠阿木
 
-整理自 [oplusrom.com](https://oplusrom.com)，更新至 **2026.11.27**。
+整理自 [oplusrom.com](https://oplusrom.com)，更新至 **2026.12.19**。
 
 按降级目录的目标版本归档，包含国行及海外版；具体适用源版本、地区及刷入要求请以对应机型说明为准。大小按十进制 GB 统计，仅提供网盘分享链接。
 
@@ -27,7 +27,7 @@
 | OPPO Find X7（PHZ110） | 降级包ColorOS PHZ110_14.0.1.501(CN01) A.78 | 9.54 GB | [夸克](https://pan.quark.cn/s/b7de1a1bd24b) · [百度](https://pan.baidu.com/s/1hvm-eBabvMTMimPDA9L19g?pwd=dxam) |
 | OPPO K12（PJR110） | 降级包ColorOS PJR110_14.0.1.800(CN01) A.29 | 8.52 GB | [夸克](https://pan.quark.cn/s/c57821619859) · [百度](https://pan.baidu.com/s/1WXUgFJ5goTuP88A1bTupCw?pwd=dxam) |
 | OPPO K12 Plus（PKS110） | 降级包ColorOS PKS110_14.0.1.401(CN01) A.19 | 8.50 GB | [夸克](https://pan.quark.cn/s/6508c309c704) |
-| OPPO Pad 2（OPD2201） | 降级包ColorOS OPD2201_14.0.0.620(CN01) C.37 | 6.68 GB | [夸克](https://pan.quark.cn/s/d0679c4eb995) |
+| OPPO Pad 2（OPD2201） | 降级包ColorOS OPD2201_14.0.0.620(CN01) C.37 | 6.68 GB | [夸克](https://pan.quark.cn/s/d0679c4eb995) · [百度](https://pan.baidu.com/s/1bMA9ezsMC3fui9YlNpW8XQ?pwd=dxam) |
 | OPPO Reno10 Pro+（PHU110） | 降级包ColorOS PHU110_14.0.0.506(CN01) C.72 | 9.26 GB | [夸克](https://pan.quark.cn/s/eed494519468) |
 | OPPO Reno11（PJH110） | 降级包ColorOS PJH110_14.0.0.702(CN01) A.47 | 9.23 GB | [夸克](https://pan.quark.cn/s/e74d82022ef6) |
 | OPPO Reno11 Pro（PJJ110） | 降级包ColorOS PJJ110_14.0.0.724(CN01) A.38 | 8.88 GB | [夸克](https://pan.quark.cn/s/2163a4c0b06b) |
@@ -57,7 +57,7 @@
 | 真我 GT Neo5 150W（RMX3706） | 降级包RealmeUI RMX3706_14.0.0.900(CN01) C.38 | 7.94 GB | [夸克](https://pan.quark.cn/s/8783d213a653) · [百度](https://pan.baidu.com/s/1petlwfcymP64g5AlbFccHQ?pwd=dxam) |
 | 真我 GT Neo5 150W（RMX3706） | 降级包RealmeUI RMX3706_14.0.0.903(CN01) C.41 | 7.90 GB | [夸克](https://pan.quark.cn/s/1621c28d6449) · [百度](https://pan.baidu.com/s/1vTRS5S5SNOA1BtfmISt0ZQ?pwd=dxam) |
 | 真我 GT Neo5 240W（RMX3708） | 降级包RealmeUI RMX3708_14.0.0.900(CN01) C.38 | 7.94 GB | [夸克](https://pan.quark.cn/s/1e74b756c208) · [百度](https://pan.baidu.com/s/1uIlOmiV38FDlry4m00hkFQ?pwd=dxam) |
-| 真我 GT Neo5 240W（RMX3708） | 降级包RealmeUI RMX3708_14.0.0.903(CN01) C.41 | 7.90 GB | [夸克](https://pan.quark.cn/s/ecb567982d83) · [百度](https://pan.baidu.com/s/1YNbU79BzFF8Km9vvYvValA?pwd=dxam) |
+| 真我 GT Neo5 240W（RMX3708） | 降级包RealmeUI RMX3708_14.0.0.903(CN01) C.41 | 7.90 GB | 即将更新网盘链接，请访问[oplusrom.com](https://oplusrom.com)查看 |
 | 真我 GT Neo5 SE（RMX3700） | 降级包RealmeUI RMX3700_14.0.0.903(CN01) C.33 | 约 7.75 GB/个，共 2 个包 | [夸克](https://pan.quark.cn/s/7afb0577d004) · [百度](https://pan.baidu.com/s/1KFsL8UzuJZpvD9e57OJW1w?pwd=dxam) |
 | 真我 GT Neo6（RMX3852） | 降级包RealmeUI RMX3852_14.0.1.617(CN01) A.24 | 约 8.02 GB/个，共 2 个包 | [夸克](https://pan.quark.cn/s/c091366d0cc2) · [百度](https://pan.baidu.com/s/1oh5mK8VaDl_7_5izSwEeXg?pwd=dxam) |
 | 真我 GT Neo6 SE（RMX3850） | 降级包RealmeUI RMX3850_14.0.1.611(CN01) A.36 | 约 7.97 GB/个，共 2 个包 | [夸克](https://pan.quark.cn/s/7e1907f840cb) · [百度](https://pan.baidu.com/s/194UZdZl0KjPkvbO7mDlu-Q?pwd=dxam) |
